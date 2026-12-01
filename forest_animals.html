@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kurale&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Лесные животные</title>
+  </head>
+  <body>
+    <style>
+      body {
+        min-height: 100vh;
+        background-color: #1e1033;
+        background-image:
+          radial-gradient(circle at 100% 100%, #1f5eff 0%, transparent 55%),
+          radial-gradient(circle at 60% 95%, #35c6ff 0%, transparent 50%),
+          radial-gradient(circle at 10% 95%, #ffe600 0%, transparent 45%),
+          radial-gradient(circle at 0% 40%, #ff9d00 0%, transparent 50%),
+          radial-gradient(circle at 0% 0%, #ff3b3b 0%, transparent 50%),
+          radial-gradient(circle at 100% 0%, #ff2fd0 0%, transparent 55%),
+          radial-gradient(circle at 55% 45%, #e4dcff 0%, transparent 60%);
+        background-size: cover;
+        user-select: none;
+        font-family: "Kurale", serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      .wrap {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 36pt;
+        line-height: 1.15;
+        color: #1e1033;
+      }
+      p {
+        margin: 0;
+        font-size: 18pt;
+        line-height: 1.6;
+        opacity: 0.92;
+        color: #1e1033;
+      }
+      .animal {
+        margin-top: 40px;
+      }
+      .animal figure {
+        margin: 0 0 16px;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+      .animal img {
+        display: block;
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+      }
+      .animal figcaption {
+        font-size: 11pt;
+        padding: 8px 14px;
+        background: rgba(30, 16, 51, 0.75);
+        color: #f4eefe;
+      }
+      .animal h2 {
+        margin: 0 0 8px;
+        font-family: "Playfair", serif;
+        font-size: 24pt;
+        font-weight: 700;
+        color: #1e1033;
+      }
+      @media (min-width: 720px) {
+        .animal {
+          display: grid;
+          grid-template-columns: 300px 1fr;
+          gap: 24px;
+          align-items: start;
+        }
+        .animal img {
+          height: 220px;
+        }
+        .animal figure {
+          margin: 0;
+        }
+      }
+      .credits {
+        margin-top: 48px;
+        font-size: 11pt;
+      }
+    </style>
+    <div class="wrap">
+      <h1>Лесные животные</h1>
+      <p>
+        Лес — это целый город, в котором без выходных живут его обитатели:
+        в кронах птицы, под корнями грызуны, а в чаще — хищники. Познакомимся
+        с самыми известными из них.
+      </p>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Canis_lupus.jpg?width=800"
+            alt="Волк"
+          />
+          <figcaption>Волк (Canis lupus). Фото: Bernard Landgraf, Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Волк</h2>
+          <p>
+            Ведёт стайный образ жизни и охотится группами. Отличный бегун: может
+            проходить десятки километров за ночь. Именно волки в сказках стали
+            «символом леса» задолго до экологов.
+          </p>
+        </div>
+      </section>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Red_fox_(Vulpes_vulpes)_cropped.jpg?width=800"
+            alt="Лиса"
+          />
+          <figcaption>Рыжая лисица (Vulpes vulpes). Фото: Malene Thyssen, Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Лиса</h2>
+          <p>
+            Всеядная хитрость с рыжей шубкой. Лиса одинаково уверенно охотится на
+            мышей зимой (слышит их под снегом) и лакомится ягодами летом. Её слух
+            позволяет услышать шаги мыши на расстоянии десятков метров.
+          </p>
+        </div>
+      </section>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Brown_bear_(Ursus_arctos_arctos)_running.jpg?width=800"
+            alt="Медведь"
+          />
+          <figcaption>Бурый медведь (Ursus arctos). Фото: Malene Thyssen, Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Медведь</h2>
+          <p>
+            Хозяин тайги. Осенью активно отъедается, а зимой уходит в берлогу —
+            но не впадает в настоящий анабиоз, а дремлет, поэтому его можно
+            разбудить, что очень нежелательно.
+          </p>
+        </div>
+      </section>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Red_squirrel_(21808).jpg?width=800"
+            alt="Белка"
+          />
+          <figcaption>Обыкновенная белка (Sciurus vulgaris). Фото: Rhododendrites, Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Белка</h2>
+          <p>
+            Непревзойдённый прыгун и «архивариус» леса: в запасе на зиму белки
+            прячут сотни орехов и не все их потом находят, из-за чего зимой
+            случайно прорастают новые деревья.
+          </p>
+        </div>
+      </section>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Hare_Lepus_timidus.jpg?width=800"
+            alt="Заяц-беляк"
+          />
+          <figcaption>Заяц-беляк (Lepus timidus). Фото: Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Заяц</h2>
+          <p>
+            Мастер камуфляжа: летом рыжевато-бурый, зимой белеет. Убегая,
+            развивает скорость до 50 км/ч и делает резкие прыжки в сторону,
+            сбивая хищника со следа.
+          </p>
+        </div>
+      </section>
+
+      <section class="animal">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Moose_in_lake.jpg?width=800"
+            alt="Лось"
+          />
+          <figcaption>Лось (Alces alces). Фото: U.S. Fish &amp; Wildlife Service, Wikimedia Commons</figcaption>
+        </figure>
+        <div>
+          <h2>Лось</h2>
+          <p>
+            Самое крупное животное наших лесов. Отлично плавает и спокойно
+            переходит болота, которые не переносят даже другие копытные.
+            Питается корой, ветками и водными растениями.
+          </p>
+        </div>
+      </section>
+
+      <p class="credits">
+        Страница о лесных животных. Все обитатели вымышленного леса рады вашей
+        тишине и уважению к их дому. Фотографии — Викисклад (Wikimedia Commons),
+        свободные лицензии.
+      </p>
+    </div>
+  </body>
+</html>
